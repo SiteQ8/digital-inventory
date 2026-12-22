@@ -67,7 +67,7 @@ The services were read on 11 November 2026. Each entry in `docs/assets/js/engine
 
 Digital inventory is by [Ali AlEnezi](https://3li.info), a senior security architect in Kuwait who leads security architecture at one of the largest financial institutions in the country and chairs cybersecurity risk committees in the financial sector in Kuwait and the Arabian Gulf.
 
-Its information is used to update his textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/). What companies offer the heirs is told in the book from the lines of this tool, and each line links to the official page to go back to when a company changes something. It adds:
+Its information is used to update his textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/). The next edition of the book takes what companies offer the heirs from the lines of this tool, and each line links to the official page to go back to when a company changes something. It adds:
 
 - What ten services, from Apple to Telegram, offer the heirs after a death, and what the owner can prepare in each today (chapter 10, Data Protection and Privacy Engineering)
 - An inventory sheet the reader fills in for a home, with no place on it for a password or a code (chapter 10, Data Protection and Privacy Engineering)
@@ -83,13 +83,13 @@ The [About page](https://siteq8.github.io/digital-inventory/about/en/) shows whe
 
 <a href="https://gulfcyber.3li.info/"><img src="docs/about/books-ar.webp" width="360" align="left" alt="الكتابان واقفان جنبا إلى جنب، المرجع العربي في الأمام والكتاب الإنجليزي خلفه"></a>
 
-أداة تجرد بها الأسرة حساباتها وأجهزتها، فتحدد من يستلم كل أصل وماذا يراد له وأين طريقة الدخول إليه، ثم تطبع ورقة تحفظ مع الوصية ودليلا للأهل.
+أداة تجرد بها الأسرة حساباتها وأجهزتها، فتحدد من يستلم كل أصل وماذا يراد له وأين حفظت طريقة الدخول إليه، ثم تطبع ورقة تحفظ مع الوصية ودليلا للأهل.
 
-أعدها [علي العنزي](https://3li.info)، وهو مهندس وقيادي في أمن المعلومات يقود هندسة الأمن في إحدى كبرى المؤسسات المالية في الكويت، ويرأس لجانا لمخاطر الأمن السيبراني في القطاع المالي في الكويت والخليج العربي.
+الأداة من إعداد [علي العنزي](https://3li.info)، وهو مهندس وقيادي في أمن المعلومات يقود هندسة الأمن في إحدى كبرى المؤسسات المالية في الكويت، ويرأس لجانا لمخاطر الأمن السيبراني في القطاع المالي في الكويت والخليج العربي.
 
 تستخدم معلومات الأداة في تحديث كتابه [«المرجع الخليجي الشامل في الأمن السيبراني»](https://gulfcyber.3li.info/).
 
-ما تتيحه الشركات للورثة يأخذه الكتاب من سطور هذه الأداة، ومع كل سطر رابط الصفحة الرسمية التي يرجع إليها إذا غيرت الشركة شيئا.
+ما تتيحه الشركات للورثة تأخذه الطبعة التالية من الكتاب من سطور هذه الأداة، ومع كل سطر رابط الصفحة الرسمية التي يرجع إليها إذا غيرت الشركة شيئا.
 
 - ما تتيحه عشر خدمات للورثة بعد الوفاة، من Apple إلى Telegram، وما يجهزه صاحب الحساب اليوم في كل منها (الفصل 11، أمن البيانات والخصوصية)
 - ورقة جرد يملؤها القارئ لبيته، وليس فيها موضع لكلمة مرور ولا رمز (الفصل 11، أمن البيانات والخصوصية)

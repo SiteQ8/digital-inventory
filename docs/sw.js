@@ -2,7 +2,7 @@
 // It answers only for this site's own files and never asks another host for anything.
 // VERSION and FILES are written by scripts/stamp.mjs and checked by the tests.
 
-const VERSION = '0206f6153819';
+const VERSION = '5acaca71718d';
 const FILES = [
   './',
   'about/fonts/alexandria-arabic-400.woff2',
