@@ -11,88 +11,88 @@
 <link rel="icon" href="assets/img/icon.svg" type="image/svg+xml">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="stylesheet" href="assets/css/site.css">
-<script src="assets/js/enter.js"></script>
 <script type="module" src="assets/js/landing.js"></script>
+<meta property="og:image" content="https://siteq8.github.io/digital-inventory/about/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="about/guide.css">
 </head>
 <body class="landing" id="top">
-<!-- Dealt: hero triptych, nav-centre, footer-statement, close-type, dark-band, pill buttons, arc mark,
-     palette white-link-blue, type SUSE with IBM Plex Sans Arabic, one moment: line-carries-colour in the sheet section. -->
-<a class="skip" href="#main" data-t="skip">انتقل إلى المحتوى</a>
+<a class="skip" href="#main" data-t="skip">إلى المحتوى</a>
 
 <header class="nav">
   <div class="wrap">
     <a class="logo" href="#top"><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M4 16.5A8.5 8.5 0 1 1 18 16.5"/></svg><span data-t="title">الجرد الرقمي</span></a>
     <nav class="nav__links" id="links" aria-label="">
-      <a href="#tool" data-t="navTool">الأداة</a>
       <a href="#steps" data-t="navSteps">الخطوات</a>
-      <a href="#sheet" data-t="navSheet">الورقة</a>
+      <a href="#services" data-t="navServices">الخدمات</a>
+      <a href="#family" data-t="navFamily">دليل الأهل</a>
       <a href="#questions" data-t="navQuestions">الأسئلة</a>
+      <a class="sq-l" href="about/"><span data-l="ar" lang="ar">عن الأداة</span><span data-l="en" lang="en">About</span></a>
     </nav>
     <div class="nav__end">
+      <button type="button" class="btn btn--quiet btn--small nav__tour sq-l" data-tour><span data-l="ar" lang="ar">جولة</span><span data-l="en" lang="en">Tour</span></button>
       <button class="btn btn--quiet btn--small" id="lang" type="button"></button>
-      <a class="btn btn--primary" href="app.html" data-t="cta">ابدأ الجرد</a>
+      <a class="btn btn--primary btn--small nav__cta" href="app.html" data-t="cta">ابدأ الجرد</a>
       <button class="btn btn--small nav__toggle" id="toggle" type="button" aria-expanded="false" aria-controls="menu" data-t="menu">القائمة</button>
     </div>
   </div>
 </header>
 <div class="sheet-menu" id="menu">
-  <a href="#tool" data-t="navTool">الأداة</a>
   <a href="#steps" data-t="navSteps">الخطوات</a>
-  <a href="#sheet" data-t="navSheet">الورقة</a>
+  <a href="#services" data-t="navServices">الخدمات</a>
+  <a href="#family" data-t="navFamily">دليل الأهل</a>
   <a href="#questions" data-t="navQuestions">الأسئلة</a>
-  <a class="btn btn--primary" href="app.html" data-t="cta">ابدأ الجرد</a>
+  <a class="sq-l" href="about/"><span data-l="ar" lang="ar">عن الأداة</span><span data-l="en" lang="en">About</span></a>
+  <button type="button" class="sq-l" data-tour><span data-l="ar" lang="ar">جولة</span><span data-l="en" lang="en">Tour</span></button>
 </div>
 
 <main id="main" tabindex="-1">
   <section class="hero" aria-labelledby="hero-h">
-    <div class="wrap"><div class="grid hero__grid">
-      <div class="span-3 hero__text">
+    <div class="wrap hero__grid">
+      <div class="hero__text">
         <h1 id="hero-h" data-t="heroH">جرد حساباتك الرقمية لأهلك</h1>
-        <p class="hero__lead" data-t="heroLead">اكتب ما تملكه من حسابات وأجهزة، ومن يستلم كل واحد منها، وأين يجد طريقة الدخول، ثم اطبعه في ورقتين تُحفظان مع وصيتك، مجاناً ودون حساب.</p>
+        <p class="hero__lead" data-t="heroLead">اكتب ما تملكه من حسابات وأجهزة، ومن يستلم كل واحد منها، وأين يجد طريقة الدخول، ثم اطبعه واحفظه مع وصيتك.</p>
+        <p class="hero__go"><a class="btn btn--primary" id="hero-cta" href="app.html" data-t="cta">ابدأ الجرد</a> <a class="link" href="#family" data-t="heroGuide">دليل الأهل للأيام الأولى</a></p>
+        <p class="muted" data-t="heroFree">مجاني ودون حساب، ولا يغادر ما تكتبه متصفحك.</p>
+        <p class="hero__ink"><span data-t="inkPrint">الأسود في الورقة مطبوع،</span> <span class="entry" data-t="inkHand">والأزرق يكتبه صاحبها.</span></p>
       </div>
-      <div class="collage span-6 start-4" id="collage" role="img" aria-label=""></div>
-      <div class="span-3 start-10 hero__cta"><a class="btn btn--primary" id="hero-cta" href="app.html"><span data-t="cta">ابدأ الجرد</span><svg class="icon icon--arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8h10M8.5 4l4 4-4 4"/></svg></a></div>
-    </div></div>
-  </section>
-
-  <section id="tool" aria-labelledby="tool-h">
-    <div class="wrap">
-      <div class="grid section-head">
-        <h2 class="span-5" id="tool-h" data-t="toolH">كل أصل ومن يستلمه في نافذة واحدة</h2>
-        <p class="span-6 start-7 muted"><span data-t="toolP">تختار الأصل من القائمة، فتكتب معرّفه ومن يستلمه وماذا يُفعل به، ثم تنجز الخطوات التي تطلبها الخدمة نفسها، والأداة تعدّ ما بقي.</span> <a class="link" href="#sheet" data-t="toolLink">شاهد الورقة المطبوعة</a></p>
-      </div>
-      <div class="app" id="app-frame" role="img" aria-label=""></div>
+      <div class="paper" id="paper" role="img" aria-label=""></div>
     </div>
   </section>
 
   <section id="steps" aria-labelledby="steps-h">
     <div class="wrap">
-      <div class="section-head"><h2 id="steps-h" data-t="stepsH">جهّز ورقتك في 3 خطوات</h2></div>
-      <div class="grid steps3" id="steps-cards"></div>
+      <h2 id="steps-h" data-t="stepsH">ثلاث خطوات</h2>
+      <ol class="steps3">
+        <li><h3 data-t="step1T">أضف ما تملكه</h3><p data-t="step1P">اختر من 19 نوعا، من الهاتف والبريد إلى البنك والنطاق.</p></li>
+        <li><h3 data-t="step2T">حدد من يستلمه</h3><p data-t="step2P">اختر مستلما لكل أصل، واكتب أين يجد طريقة الدخول، وأنجز ما تطلبه الخدمة نفسها.</p></li>
+        <li><h3 data-t="step3T">اطبع الورقة</h3><p data-t="step3P">صفحتان بمقاس A4، الأولى للجرد والثانية دليل لأهلك في الأيام الأولى.</p></li>
+      </ol>
+      <div class="app" id="app-frame" role="img" aria-label=""></div>
     </div>
   </section>
 
-  <section class="band" id="sheet" aria-labelledby="sheet-h">
-    <div class="veil" aria-hidden="true"></div><div class="veil__line" aria-hidden="true"></div>
-    <div class="wrap"><div class="grid band__grid">
-      <div class="span-5 band__text">
-        <h2 id="sheet-h" data-reveal data-t="sheetH">ورقة تُحفظ مع الوصية</h2>
-        <p data-reveal data-t="sheetP">يجد فيها أهلك ما تملكه ومن يستلمه وأين طريقة الدخول، وليس فيها كلمة مرور واحدة، لأن الأداة لا تطلبها ولا تخزّنها.</p>
-        <ul class="band__rows" id="sheet-rows" data-reveal></ul>
-      </div>
-      <div class="span-7 start-6 paper" id="paper" role="img" aria-label="" data-reveal></div>
-    </div></div>
+  <section id="services" aria-labelledby="services-h">
+    <div class="wrap">
+      <h2 id="services-h" data-t="servicesH">ما تتيحه الخدمات بعد الوفاة</h2>
+      <p class="intro" id="sources-note"></p>
+      <ul class="services" id="services-list"></ul>
+    </div>
+  </section>
+
+  <section id="family" aria-labelledby="family-h">
+    <div class="wrap">
+      <h2 id="family-h" data-t="guideHeading">دليل الأهل للأيام الأولى</h2>
+      <p class="intro" data-t="guideIntro">يطبع هذا الدليل مع الورقة، وهو لمن يستلمها لا لصاحبها.</p>
+      <ol class="guide guide--wide" id="family-list"></ol>
+    </div>
   </section>
 
   <section id="questions" aria-labelledby="faq-h">
-    <div class="wrap"><div class="grid">
-      <div class="span-5 faq__side">
-        <h2 id="faq-h" data-t="faqH">الأسئلة</h2>
-        <p class="muted" data-t="faqP">ما يُسأل عنه قبل كتابة أول أصل.</p>
-        <a class="link" href="#top" data-repo rel="noopener" data-t="faqLink">اقرأ الشيفرة المصدرية</a>
-      </div>
-      <div class="span-6 start-7 faq" id="faq"></div>
-    </div></div>
+    <div class="wrap">
+      <h2 id="faq-h" data-t="faqH">الأسئلة</h2>
+      <dl class="faq" id="faq"></dl>
+    </div>
   </section>
 </main>
 
@@ -100,23 +100,50 @@
   <div class="wrap">
     <div class="close">
       <h2 id="close-h" data-t="closeH">اكتب جردك واطبعه لأهلك</h2>
-      <p class="muted" data-t="closeLine">مجاني ومفتوح المصدر، ودون حساب.</p>
-      <a class="btn btn--primary btn--xl" id="close-cta" href="app.html"><span data-t="cta">ابدأ الجرد</span><svg class="icon icon--arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8h10M8.5 4l4 4-4 4"/></svg></a>
+      <a class="btn btn--primary" id="close-cta" href="app.html" data-t="cta">ابدأ الجرد</a>
     </div>
     <div class="foot">
+      <p><span id="foot-year"></span></p>
       <nav class="foot__links" aria-label="">
-        <a href="#tool" data-t="navTool">الأداة</a>
-        <a href="#steps" data-t="navSteps">الخطوات</a>
-        <a href="#sheet" data-t="navSheet">الورقة</a>
-        <a href="#questions" data-t="navQuestions">الأسئلة</a>
-        <a href="#top" data-repo rel="noopener" data-t="code">الشيفرة المصدرية</a>
+        <a class="sq-l" href="about/"><span data-l="ar" lang="ar">عن الأداة</span><span data-l="en" lang="en">About</span></a>
+        <a href="#top" data-repo rel="noopener" data-t="code">الشيفرة على GitHub</a>
       </nav>
-      <div class="foot__legal"><span id="foot-year"></span><span data-t="by">صنعها علي العنزي</span></div>
+      <p data-t="by">من عمل علي العنزي</p>
     </div>
   </div>
 </footer>
 
-<nav class="actionbar" id="actionbar" aria-label=""><a class="btn btn--primary" href="app.html" data-t="cta">ابدأ الجرد</a></nav>
 <noscript><p class="wrap">تحتاج هذه الصفحة إلى JavaScript لعرض صور الأداة. This page needs JavaScript to draw the tool.</p></noscript>
+<!-- guide -->
+<dialog class="sq sq-notice" id="sq-notice" aria-labelledby="sq-nh" aria-describedby="sq-np">
+  <div class="sq-in">
+    <img src="about/mark.svg" width="52" height="52" alt="">
+    <h2 id="sq-nh"><span data-l="ar" lang="ar" dir="rtl">تنويه</span><span data-l="en" lang="en" dir="ltr">Disclaimer</span></h2>
+    <p id="sq-np"><span data-l="ar" lang="ar" dir="rtl">هذه الأداة عمل مستقل لعلي العنزي، وهي جرد وإرشاد للأهل وليست وصية شرعية ولا مستندا قانونيا، ولا صلة لها بالشركات المذكورة فيها، ويبقى ما تكتبه في متصفحك، فلا تكتب فيها كلمة مرور ولا رمزا.</span><span data-l="en" lang="en" dir="ltr">This tool is independent work by Ali AlEnezi. It is an inventory and a guide for the family, not a religious or legal will, and it has no link with the companies it names. What you write stays in your browser. Never write a password or a code in it.</span></p>
+    <div class="sq-go">
+      <button type="button" class="sq-btn" data-enter autofocus><span data-l="ar" lang="ar" dir="rtl">ابدأ الاستخدام</span><span data-l="en" lang="en" dir="ltr">Continue</span></button>
+      <button type="button" class="sq-text" data-tour><span data-l="ar" lang="ar" dir="rtl">جولة في الأداة</span><span data-l="en" lang="en" dir="ltr">Take the tour</span></button>
+    </div>
+  </div>
+</dialog>
+<dialog class="sq sq-tour" id="sq-tour" aria-label="جولة في الأداة | A tour of the tool">
+  <div class="sq-ring" aria-hidden="true"></div>
+  <div class="sq-card">
+    <p class="sq-n"></p>
+    <div aria-live="polite">
+      <div class="sq-step" data-at="#paper" hidden><h2><span data-l="ar" lang="ar" dir="rtl">الورقة المطبوعة</span><span data-l="en" lang="en" dir="ltr">The printed sheet</span></h2><p><span data-l="ar" lang="ar" dir="rtl">هذا ما يبقى مع وصيتك، والأزرق فيها هو ما تكتبه أنت.</span><span data-l="en" lang="en" dir="ltr">This is what stays with your will. The blue on it is what you write.</span></p></div>
+      <div class="sq-step" data-at="#app-frame" hidden><h2><span data-l="ar" lang="ar" dir="rtl">الأداة</span><span data-l="en" lang="en" dir="ltr">The tool</span></h2><p><span data-l="ar" lang="ar" dir="rtl">تختار الأصل من القائمة، فتكتب من يستلمه وأين طريقة الدخول، ثم تنجز ما تطلبه الخدمة نفسها.</span><span data-l="en" lang="en" dir="ltr">Choose an asset from the list, write who receives it and where the way in is, then finish what the service itself asks for.</span></p></div>
+      <div class="sq-step" data-at="#services-list" hidden><h2><span data-l="ar" lang="ar" dir="rtl">طرق الخدمات</span><span data-l="en" lang="en" dir="ltr">The services</span></h2><p><span data-l="ar" lang="ar" dir="rtl">عشر خدمات وما تتيحه للورثة، ومع كل واحدة رابط صفحتها الرسمية.</span><span data-l="en" lang="en" dir="ltr">Ten services and what each offers the heirs, with the link to its official page.</span></p></div>
+      <div class="sq-step" data-at="#family-list" hidden><h2><span data-l="ar" lang="ar" dir="rtl">دليل الأهل</span><span data-l="en" lang="en" dir="ltr">The family guide</span></h2><p><span data-l="ar" lang="ar" dir="rtl">ثماني نصائح للأيام الأولى، وتطبع مع الورقة لمن يستلمها.</span><span data-l="en" lang="en" dir="ltr">Eight pieces of advice for the first days. They print with the sheet, for whoever receives it.</span></p></div>
+    </div>
+    <div class="sq-go">
+      <button type="button" class="sq-btn" data-next><span class="more"><span data-l="ar" lang="ar" dir="rtl">التالي</span><span data-l="en" lang="en" dir="ltr">Next</span></span><span class="last"><span data-l="ar" lang="ar" dir="rtl">إنهاء</span><span data-l="en" lang="en" dir="ltr">Done</span></span></button>
+      <button type="button" class="sq-text" data-back><span data-l="ar" lang="ar" dir="rtl">السابق</span><span data-l="en" lang="en" dir="ltr">Back</span></button>
+      <button type="button" class="sq-text" data-end><span data-l="ar" lang="ar" dir="rtl">إنهاء الجولة</span><span data-l="en" lang="en" dir="ltr">End the tour</span></button>
+    </div>
+  </div>
+</dialog>
+<script src="about/guide.js" data-key="digital-inventory-notice" defer></script>
+<!-- /guide -->
 </body>
 </html>

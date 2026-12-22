@@ -55,23 +55,17 @@ for (const lang of ['ar', 'en']) {
     /* The front page */
     await page.goto(`${base}?lang=${lang}`);
     await page.evaluate(() => document.fonts.ready);
-    await page.waitForTimeout(1400);
+    await page.waitForTimeout(400);
     if (await page.getAttribute('html', 'dir') !== (lang === 'ar' ? 'rtl' : 'ltr')) note(tag, 'wrong direction');
-    if (await page.locator('#hero-h .mask').count()) note(tag, 'the heading kept its entrance masks');
-    if (await page.locator('#app-frame .row').count() < 9) note(tag, 'the tool window shows too few assets');
+    // The note of a first visit opens over the page and closes with its first button.
+    if (!(await page.locator('#sq-notice[open]').count())) note(tag, 'the note of a first visit did not open');
+    else await page.click('#sq-notice [data-enter]');
+    if (!(await page.locator('#paper table').count())) note(tag, 'the sheet is missing from the top of the page');
+    if (await page.locator('#app-frame .row').count() < 8) note(tag, 'the tool window shows too few assets');
+    if (await page.locator('#services-list a').count() !== 10) note(tag, 'the list of services is not whole');
+    if (await page.locator('#family-list li').count() !== 8) note(tag, 'the family guide is not whole');
     if (await page.locator('#faq .faq__item').count() !== 6) note(tag, 'the questions are missing');
-    if (!(await page.locator('#paper table').count())) note(tag, 'the sheet is missing from its section');
-    const tall = await page.evaluate(() => [document.querySelector('.hero').getBoundingClientRect().height, innerHeight]);
-    if (Math.abs(tall[0] - tall[1]) > 1) note(tag, `the hero is ${tall[0]}px on a ${tall[1]}px screen`);
     await overflow('front'); await small('front'); await shot('front');
-    if (name === 'desktop') {
-      const screens = await page.evaluate(() => document.documentElement.scrollHeight / innerHeight);
-      if (Math.abs(screens - Math.round(screens)) > 0.01) note(tag, `the front page is ${screens.toFixed(2)} screens, not whole screens`);
-      await page.evaluate(() => window.scrollTo(0, document.getElementById('sheet').offsetTop - innerHeight * 0.6));
-      await page.waitForTimeout(300);
-      await page.screenshot({ path: join(OUT, `${tag}-moment.png`) });
-    }
-    await page.evaluate(() => window.scrollTo(0, 0));
     await page.click('#hero-cta');
     await page.waitForURL(/app\.html/);
 

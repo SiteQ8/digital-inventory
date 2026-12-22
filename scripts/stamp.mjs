@@ -19,9 +19,11 @@ function walk(dir, out = []) {
   return out;
 }
 
-// Every published file except the worker itself and the domain file.
+// Every published file except the worker itself, the domain file, and the About pages with their
+// pictures. The note and the tour of the front page live beside them and are kept.
+const KEPT = /[\\/]about[\\/](guide\.(css|js)|mark\.svg|fonts[\\/].*\.woff2)$/;
 export function manifest() {
-  const paths = walk(DOCS).filter((p) => p !== SW && !p.endsWith('CNAME'));
+  const paths = walk(DOCS).filter((p) => p !== SW && !p.endsWith('CNAME') && (!/[\\/]about[\\/]/.test(p) || KEPT.test(p)));
   const hash = createHash('sha256');
   const files = paths.map((p) => {
     const rel = p.slice(DOCS.length).split('\\').join('/');

@@ -2,9 +2,16 @@
 // It answers only for this site's own files and never asks another host for anything.
 // VERSION and FILES are written by scripts/stamp.mjs and checked by the tests.
 
-const VERSION = '098cbd506dec';
+const VERSION = '21c009b6455a';
 const FILES = [
   './',
+  'about/fonts/alexandria-arabic-400.woff2',
+  'about/fonts/alexandria-arabic-600.woff2',
+  'about/fonts/alexandria-latin-400.woff2',
+  'about/fonts/alexandria-latin-600.woff2',
+  'about/guide.css',
+  'about/guide.js',
+  'about/mark.svg',
   'app.html',
   'assets/css/site.css',
   'assets/fonts/plex-ar-400.woff2',
@@ -18,7 +25,6 @@ const FILES = [
   'assets/js/engine/i18n.js',
   'assets/js/engine/model.js',
   'assets/js/engine/vault.js',
-  'assets/js/enter.js',
   'assets/js/landing.js',
   'assets/js/ui.js',
   'index.html',

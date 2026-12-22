@@ -177,7 +177,7 @@ function viewPeople() {
       return h('li', null,
         h('div', null,
           h('p', { class: 'people__name entry' }, p.name, p.relation ? h('span', { class: 'people__rel' }, p.relation) : null),
-          h('p', { class: 'hint' }, [p.contact ? h('bdi', null, p.contact) : null, p.contact ? ' · ' : null, t.holds(count)])),
+          h('p', { class: 'hint' }, [p.contact ? h('bdi', null, p.contact) : null, p.contact ? (lang === 'ar' ? '، ' : ', ') : null, t.holds(count)])),
         h('button', {
           class: 'btn btn--quiet btn--danger', type: 'button', 'aria-label': t.removePerson(p.name),
           onclick: () => commit(model.removePerson(state, p.id), 'p-name'),
@@ -347,6 +347,7 @@ function applyLanguage() {
   document.getElementById('tabs').setAttribute('aria-label', t.tabsLabel);
   document.getElementById('home').setAttribute('aria-label', t.homeLabel);
   document.getElementById('sources-note').textContent = t.sourcesNote(formatDate(CHECKED, lang));
+  document.getElementById('about-link').href = lang === 'ar' ? 'about/' : 'about/en/';
   const code = document.getElementById('code-link');
   if (brand.repo) { code.href = brand.repo; code.hidden = false; }
   render();
