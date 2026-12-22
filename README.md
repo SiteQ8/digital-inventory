@@ -11,13 +11,7 @@
 
 When someone dies, their family loses track of their accounts, photos, subscriptions and wallets, because nobody knows what exists or how to reach it. This tool lists the digital assets a person owns, who receives each one, what should happen to it and where the way in is kept. It then prints a sheet to keep with the will, and a guide for the family's first days.
 
-It runs in the browser, in Arabic and English: [siteq8.github.io/digital-inventory](https://siteq8.github.io/digital-inventory/).
-
-<img src="docs/about/shot-en.webp" width="100%" alt="The front page of the tool, with the printed sheet: a table of assets, what each needs, and who receives it">
-
 <div dir="rtl">
-
-## بالعربية
 
 حين يتوفى شخص تضيع على أهله حساباته وصوره واشتراكاته ومحافظه، لأنهم لا يعرفون ما الذي يملكه ولا كيف يصلون إليه.
 
@@ -26,6 +20,10 @@ It runs in the browser, in Arabic and English: [siteq8.github.io/digital-invento
 لا تطلب الأداة كلمة مرور ولا رمزا ولا رقم بطاقة وليس فيها حقل لها، ولا ترسل شيئا إلى أي خادم، ولا تفتي ولا تقسم تركة، وما له قيمة مالية يراجع فيه المختص الشرعي أو القانوني.
 
 </div>
+
+It runs in the browser, in Arabic and English: [siteq8.github.io/digital-inventory](https://siteq8.github.io/digital-inventory/).
+
+<img src="docs/about/shot-en.webp" width="100%" alt="The front page of the tool, with the printed sheet: a table of assets, what each needs, and who receives it">
 
 ## What it does
 
