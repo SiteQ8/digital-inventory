@@ -7,7 +7,7 @@ import brand from './engine/brand.js';
 import { h, icon, context, assetList, assetDetail, sheetPaper, guideList, sample } from './ui.js';
 
 const STORE_LANG = 'digital-inventory-lang';
-const SHOWN = ['phone', 'apple', 'manager', 'google', 'bank', 'whatsapp', 'subscription', 'domain'];
+const SHOWN = ['phone', 'apple', 'bitwarden', 'google', 'bank', 'whatsapp', 'subscription', 'domain'];
 
 let lang = 'ar';
 let t = strings(lang);
@@ -62,8 +62,8 @@ function drawServices() {
     h('h3', null, s.name[lang]),
     h('p', null, s.path[lang]),
     h('p', { class: 'services__src' },
-      h('a', { class: 'link', href: s.source, rel: 'noopener noreferrer', 'aria-label': `${t.source}, ${s.name[lang]}` }, t.source),
-      s.level === 'link' ? h('span', { class: 'hint' }, t.levelLink(date)) : null))));
+      h('a', { class: 'link', href: s.source, rel: 'noopener noreferrer', 'aria-label': `${t.source}${t.comma}${s.name[lang]}` }, t.source),
+      s.level === 'read' ? h('span', { class: 'hint' }, t.levelRead(date)) : null))));
 }
 
 function drawWords(c) {
@@ -97,7 +97,7 @@ function applyLanguage() {
   button.setAttribute('aria-label', t.langLabel);
   document.querySelectorAll('nav[aria-label]').forEach((n) => n.setAttribute('aria-label', t.navLabel));
   document.getElementById('foot-year').textContent = t.footYear(new Date().getFullYear());
-  document.getElementById('sources-note').textContent = t.sourcesNote(formatDate(CHECKED, lang));
+  document.getElementById('sources-note').textContent = t.sourcesNote;
   document.querySelectorAll('[data-repo]').forEach((a) => { if (brand.repo) a.href = brand.repo; else a.hidden = true; });
   document.querySelectorAll('a[href^="app.html"]').forEach((a) => { a.href = `app.html?lang=${lang}`; });
   document.querySelectorAll('a[href^="about/"]').forEach((a) => { a.href = lang === 'ar' ? 'about/' : 'about/en/'; });

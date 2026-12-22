@@ -1,6 +1,5 @@
 import * as model from './engine/model.js';
 import * as vault from './engine/vault.js';
-import { CHECKED } from './engine/catalog.js';
 import { strings, formatDate } from './engine/i18n.js';
 import brand from './engine/brand.js';
 import { h, icon, context, assetList, assetDetail, adder, guideList, sheetPaper, sheetGuide, stateMark } from './ui.js';
@@ -140,7 +139,9 @@ function viewAssets(c, sub) {
         h('h1', { id: 'assets-title', tabindex: '-1' }, t.assetsHeading),
         h('a', { class: 'btn btn--primary btn--small', href: '#assets/add', id: 'add-link' }, icon('plus'), t.addHeading)),
       h('p', { class: 'note' }, t.noSecrets),
-      h('div', { id: 'asset-list' }, assetList(c, shown ? shown.id : ''))),
+      h('div', { id: 'asset-list' }, assetList(c, shown ? shown.id : '')),
+      // the wide screen says this beside the list, where the kinds are
+      state.assets.length ? null : h('p', { class: 'empty empty--phone' }, t.assetsEmpty)),
     h('section', { class: 'md__detail', 'aria-labelledby': 'detail-title' },
       shown ? assetDetail(c, shown) : addPane))];
 }
@@ -177,7 +178,7 @@ function viewPeople() {
       return h('li', null,
         h('div', null,
           h('p', { class: 'people__name entry' }, p.name, p.relation ? h('span', { class: 'people__rel' }, p.relation) : null),
-          h('p', { class: 'hint' }, [p.contact ? h('bdi', null, p.contact) : null, p.contact ? (lang === 'ar' ? '، ' : ', ') : null, t.holds(count)])),
+          h('p', { class: 'hint' }, [p.contact ? h('bdi', null, p.contact) : null, p.contact ? t.comma : null, t.holds(count)])),
         h('button', {
           class: 'btn btn--quiet btn--danger', type: 'button', 'aria-label': t.removePerson(p.name),
           onclick: () => commit(model.removePerson(state, p.id), 'p-name'),
@@ -346,7 +347,7 @@ function applyLanguage() {
   button.setAttribute('aria-label', t.langLabel);
   document.getElementById('tabs').setAttribute('aria-label', t.tabsLabel);
   document.getElementById('home').setAttribute('aria-label', t.homeLabel);
-  document.getElementById('sources-note').textContent = t.sourcesNote(formatDate(CHECKED, lang));
+  document.getElementById('sources-note').textContent = t.sourcesNote;
   document.getElementById('about-link').href = lang === 'ar' ? 'about/' : 'about/en/';
   const code = document.getElementById('code-link');
   if (brand.repo) { code.href = brand.repo; code.hidden = false; }

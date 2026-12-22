@@ -30,7 +30,7 @@ It runs in the browser, in Arabic and English: [siteq8.github.io/digital-invento
 ## What it does
 
 - Lists 19 kinds of assets in 9 categories, from Apple and Google accounts to banks, crypto wallets, domains and devices.
-- Shows what each service really offers after a death, with a link to its official source and the date it was read.
+- Shows what each service offers after a death, with a link to its official page and, where the page could be read, the date.
 - Shows what the owner can prepare today, such as an Apple Legacy Contact or Google's Inactive Account Manager.
 - Counts what is still missing for each asset. The inventory is complete when nothing is missing, a copy is saved and the sheet is printed.
 - Prints the inventory and the family guide on two pages, in Arabic or English.
@@ -67,11 +67,11 @@ The services were read on 11 November 2026. Each entry in `docs/assets/js/engine
 
 Digital inventory is by [Ali AlEnezi](https://3li.info), a senior security architect in Kuwait who leads security architecture at one of the largest financial institutions in the country and chairs cybersecurity risk committees in the financial sector in Kuwait and the Arabian Gulf.
 
-Its information is used to update his textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/). When a company changes what it offers the heirs, its line here is corrected with the official page and the date it was read, and the example in the book follows. It adds:
+Its information is used to update his textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/). What companies offer the heirs is told in the book from the lines of this tool, and each line links to the official page to go back to when a company changes something. It adds:
 
 - What ten services, from Apple to Telegram, offer the heirs after a death, and what the owner can prepare in each today (chapter 10, Data Protection and Privacy Engineering)
 - An inventory sheet the reader fills in for a home, with no place on it for a password or a code (chapter 10, Data Protection and Privacy Engineering)
-- A guide for the family in the first days, with the fraudsters who follow death notices and ask for a code (chapter 21, People, Culture and Workforce)
+- A guide for the family in the first days, with a warning about fraudsters who follow death notices and ask for a code (chapter 21, People, Culture and Workforce)
 
 The [About page](https://siteq8.github.io/digital-inventory/about/en/) shows where each of these lands in the book.
 
@@ -89,7 +89,7 @@ The [About page](https://siteq8.github.io/digital-inventory/about/en/) shows whe
 
 تستخدم معلومات الأداة في تحديث كتابه [«المرجع الخليجي الشامل في الأمن السيبراني»](https://gulfcyber.3li.info/).
 
-إذا غيرت شركة ما تتيحه للورثة عدل سطرها هنا مع رابط صفحتها الرسمية وتاريخ مراجعتها، ثم عدل مثاله في الكتاب.
+ما تتيحه الشركات للورثة يأخذه الكتاب من سطور هذه الأداة، ومع كل سطر رابط الصفحة الرسمية التي يرجع إليها إذا غيرت الشركة شيئا.
 
 - ما تتيحه عشر خدمات للورثة بعد الوفاة، من Apple إلى Telegram، وما يجهزه صاحب الحساب اليوم في كل منها (الفصل 11، أمن البيانات والخصوصية)
 - ورقة جرد يملؤها القارئ لبيته، وليس فيها موضع لكلمة مرور ولا رمز (الفصل 11، أمن البيانات والخصوصية)

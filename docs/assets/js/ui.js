@@ -120,11 +120,11 @@ function selectField(c, asset, key, label, options, emptyText) {
   return field(id, label, null, select);
 }
 
-export function levelLine(c, svc) {
-  const date = formatDate(CHECKED, c.lang);
-  if (svc.level === 'read') return c.t.levelRead(date);
-  if (svc.level === 'link') return c.t.levelLink(date);
-  return c.t.levelAdvice;
+// Where the words about a service come from: its official page, with the date it was read, or general practice.
+export function sourceLine(c, svc) {
+  if (!svc.source) return c.t.levelAdvice;
+  return [h('a', { class: 'link', href: svc.source, rel: 'noopener noreferrer', target: '_blank' }, c.t.source),
+    svc.level === 'read' ? c.t.comma + c.t.levelRead(formatDate(CHECKED, c.lang)) : null];
 }
 
 export function stepList(c, asset) {
@@ -164,8 +164,7 @@ export function assetDetail(c, asset) {
       h('p', null, c.say(svc.path)),
       h('h3', null, c.t.afterHeading),
       h('p', null, c.say(svc.after)),
-      h('p', { class: 'hint' }, levelLine(c, svc), ' ',
-        svc.source ? h('a', { class: 'link', href: svc.source, rel: 'noopener noreferrer', target: '_blank' }, c.t.source) : null)),
+      h('p', { class: 'hint' }, sourceLine(c, svc))),
     h('button', {
       class: 'btn btn--quiet btn--danger', type: 'button',
       'aria-label': c.t.removeAsset(c.assetName(asset)),
@@ -242,7 +241,7 @@ export function sample(lang) {
   const rows = [
     ['phone', wife, 'handover', safe, true, number],
     ['apple', wife, 'handover', safe, true, mail],
-    ['manager', son, 'handover', safe, true, mail],
+    ['bitwarden', son, 'handover', safe, true, mail],
     ['google', son, 'decide', safe, false, mail],
     ['bank', wife, 'handover', ar ? 'يراجع الورثة البنك' : 'The heirs go to the bank', true, ''],
     ['whatsapp', wife, 'memorial', '', false, number],
