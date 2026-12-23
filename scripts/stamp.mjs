@@ -21,7 +21,7 @@ function walk(dir, out = []) {
 
 // Every published file except the worker itself, the domain file, and the About pages with their
 // pictures. The note and the tour of the front page live beside them and are kept.
-const KEPT = /[\\/]about[\\/](guide\.(css|js)|mark\.svg|fonts[\\/].*\.woff2)$/;
+const KEPT = /[\\/]about[\\/](guide\.(css|js)|mark\.svg)$/;
 export function manifest() {
   const paths = walk(DOCS).filter((p) => p !== SW && !p.endsWith('CNAME') && (!/[\\/]about[\\/]/.test(p) || KEPT.test(p)));
   const hash = createHash('sha256');

@@ -1,17 +1,26 @@
-<!-- logo -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/about/logo-dark.svg">
-    <img src="docs/about/logo.svg" height="84" alt="Digital inventory">
-  </picture>
-</p>
-<!-- /logo -->
+# <img src="docs/about/mark.svg" width="36" height="36" alt="" align="center"> Digital inventory
 
-# Digital inventory
+<!-- film -->
+![Ten seconds of the digital inventory: its owner chooses who receives the Google account, writes where the way in is kept, and prints the sheet](docs/about/flow-en.gif)
+
+The family’s accounts and devices and who receives them, on a sheet to keep with the will.
+
+**[Open it](https://siteq8.github.io/digital-inventory/)** | [How it works](https://siteq8.github.io/digital-inventory/about/en/) | [بالعربية](#بالعربية)
+<!-- /film -->
 
 When someone dies, their family loses track of their accounts, photos, subscriptions and wallets, because nobody knows what exists or how to reach it. This tool lists the digital assets a person owns, who receives each one, what should happen to it and where the way in is kept. It then prints a sheet to keep with the will, and a guide for the family's first days.
 
 <div dir="rtl">
+
+## بالعربية
+
+<!-- film-ar -->
+![عشر ثوان من الجرد الرقمي، يختار صاحبه من يستلم حساب Google ويكتب أين يجد طريقة الدخول، ثم تظهر الورقة المطبوعة](docs/about/flow.gif)
+
+حسابات العائلة وأجهزتها ومن يستلمها، في ورقة تحفظ مع الوصية.
+
+**[افتحها](https://siteq8.github.io/digital-inventory/)** | [شرحها](https://siteq8.github.io/digital-inventory/about/)
+<!-- /film-ar -->
 
 حين يتوفى شخص تضيع على أهله حساباته وصوره واشتراكاته ومحافظه، لأنهم لا يعرفون ما الذي يملكه ولا كيف يصلون إليه.
 
@@ -20,10 +29,6 @@ When someone dies, their family loses track of their accounts, photos, subscript
 لا تطلب الأداة كلمة مرور ولا رمزا ولا رقم بطاقة وليس فيها حقل لها، ولا ترسل شيئا إلى أي خادم، ولا تفتي ولا تقسم تركة، وما له قيمة مالية يراجع فيه المختص الشرعي أو القانوني.
 
 </div>
-
-It runs in the browser, in Arabic and English: [siteq8.github.io/digital-inventory](https://siteq8.github.io/digital-inventory/).
-
-<img src="docs/about/shot-en.webp" width="100%" alt="The front page of the tool, with the printed sheet: a table of assets, what each needs, and who receives it">
 
 ## What it does
 
@@ -59,41 +64,25 @@ The tests fail when the two languages differ in keys, an Arabic sentence carries
 The services were read on 11 November 2026. Each entry in `docs/assets/js/engine/catalog.js` carries a level: `read` (the official page was read), `link` (the page exists but could not be read on that date, so the entry says only what its title states) or `advice` (general practice, no single source). Providers change these routes, so the page asks the reader to check the source.
 
 <!-- about -->
-## The author and the book
+## In my textbook
 
-<a href="https://cyberingulf.3li.info/"><img src="docs/about/books-en.webp" width="360" align="right" alt="The two books standing side by side, the English textbook in front and the Arabic reference behind it"></a>
+<a href="https://cyberingulf.3li.info/"><img src="docs/about/books-en.webp" width="280" align="right" alt="The two books standing side by side, the English textbook in front and the Arabic reference behind it"></a>
 
-Digital inventory is by [Ali AlEnezi](https://3li.info), a senior security architect in Kuwait who leads security architecture at one of the largest financial institutions in the country and chairs cybersecurity risk committees in the financial sector in Kuwait and the Arabian Gulf.
+In my textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/), the chapter on data protection takes the blank sheet and what each company offers the heirs. The chapter on people takes the guide for the first days.
 
-Its information is used to update his textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/). The next edition of the book takes what companies offer the heirs from the lines of this tool, and each line links to the official page to go back to when a company changes something. It adds:
-
-- What ten services, from Apple to Telegram, offer the heirs after a death, and what the owner can prepare in each today (chapter 10, Data Protection and Privacy Engineering)
-- An inventory sheet the reader fills in for a home, with no place on it for a password or a code (chapter 10, Data Protection and Privacy Engineering)
-- A guide for the family in the first days, with a warning about fraudsters who follow death notices and ask for a code (chapter 21, People, Culture and Workforce)
-
-The [About page](https://siteq8.github.io/digital-inventory/about/en/) shows where each of these lands in the book.
+Digital inventory is the work of [Ali AlEnezi](https://3li.info), a senior security architect in Kuwait. [My other tools](https://github.3li.info/)
 
 <br clear="both">
 
 <div dir="rtl">
 
-## عن الأداة والكتاب
+## في كتابي
 
-<a href="https://gulfcyber.3li.info/"><img src="docs/about/books-ar.webp" width="360" align="left" alt="الكتابان واقفان جنبا إلى جنب، المرجع العربي في الأمام والكتاب الإنجليزي خلفه"></a>
+<a href="https://gulfcyber.3li.info/"><img src="docs/about/books-ar.webp" width="280" align="left" alt="الكتابان واقفان جنبا إلى جنب، المرجع العربي في الأمام والكتاب الإنجليزي خلفه"></a>
 
-أداة تجرد بها الأسرة حساباتها وأجهزتها، فتحدد من يستلم كل أصل وماذا يراد له وأين حفظت طريقة الدخول إليه، ثم تطبع ورقة تحفظ مع الوصية ودليلا للأهل.
+يأخذ فصل أمن البيانات والخصوصية في كتابي [«المرجع الخليجي الشامل في الأمن السيبراني»](https://gulfcyber.3li.info/) ورقة الجرد وما تتيحه الشركات للورثة، ويأخذ فصل العنصر البشري والتوعية الأمنية دليل الأيام الأولى.
 
-الأداة من إعداد [علي العنزي](https://3li.info)، وهو مهندس وقيادي في أمن المعلومات يقود هندسة الأمن في إحدى كبرى المؤسسات المالية في الكويت، ويرأس لجانا لمخاطر الأمن السيبراني في القطاع المالي في الكويت والخليج العربي.
-
-تستخدم معلومات الأداة في تحديث كتابه [«المرجع الخليجي الشامل في الأمن السيبراني»](https://gulfcyber.3li.info/).
-
-ما تتيحه الشركات للورثة تأخذه الطبعة التالية من الكتاب من سطور هذه الأداة، ومع كل سطر رابط الصفحة الرسمية التي يرجع إليها إذا غيرت الشركة شيئا.
-
-- ما تتيحه عشر خدمات للورثة بعد الوفاة، من Apple إلى Telegram، وما يجهزه صاحب الحساب اليوم في كل منها (الفصل 11، أمن البيانات والخصوصية)
-- ورقة جرد يملؤها القارئ لبيته، وليس فيها موضع لكلمة مرور ولا رمز (الفصل 11، أمن البيانات والخصوصية)
-- دليل الأيام الأولى للأهل، ومنه الحذر ممن يتتبعون أخبار الوفيات ويطلبون رمزا أو تحويلا (الفصل 17، العنصر البشري والتوعية الأمنية)
-
-في [صفحة عن الأداة](https://siteq8.github.io/digital-inventory/about/) موضع كل إضافة من فصول الكتاب.
+الجرد الرقمي من عمل [علي العنزي](https://3li.info)، وهو مهندس وقيادي في أمن المعلومات في الكويت، و[هذه بقية أدواتي](https://github.3li.info/ar/).
 
 <br clear="both">
 
