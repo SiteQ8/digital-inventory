@@ -2,7 +2,7 @@
 // It answers only for this site's own files and never asks another host for anything.
 // VERSION and FILES are written by scripts/stamp.mjs and checked by the tests.
 
-const VERSION = '31bc5f724acc';
+const VERSION = 'e2bf0d2a0570';
 const FILES = [
   './',
   'about/guide.css',
